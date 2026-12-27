@@ -1,6 +1,6 @@
 ---
 name: book-to-study-guide
-description: Turn a user-provided book PDF into a source-grounded Markdown study guide or practical playbook, preserving its ideas, frameworks, stories, and page references. When requested, organize and publish the PDF/guide pair in the book library.
+description: Turn a user-provided book PDF into a source-grounded Markdown study guide, practical playbook, or creator idea bank with page-linked ideas, stories, and frameworks. When requested, publish the PDF and Markdown in the book library.
 ---
 
 # Book to study guide
@@ -18,6 +18,7 @@ Create a useful reading companion from the supplied PDF, not a raw text dump. Fo
 - Use the linked framework for required sections, optional components, guide shapes, and the Markdown skeleton. Put the guide beside the PDF.
 - Default to source order. Use a thematic playbook when requested, with a chapter-to-theme source map. Adapt the fields to the genre and actual content; do not fill unsupported categories.
 - Page-link substantive claims and examples. Clearly label derived applications and new illustrations. Never present an invented case, outcome, or modern claim as something reported by the book.
+- For this library, add the framework's compact creator idea bank when the source supports it. Keep platform-ready drafts in a separate file when requested.
 
 ## Verify
 

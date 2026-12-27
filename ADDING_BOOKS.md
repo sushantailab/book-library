@@ -20,6 +20,8 @@ To create a guide from a new PDF, use the [`book-to-study-guide` skill](skills/b
 
 The skill's [PDF-to-Markdown framework](skills/book-to-study-guide/references/markdown-framework.md) lists what to include in the guide and how to verify it.
 
+If you also want Instagram posts, short videos, quote cards, or leadership and marketing ideas, ask for a creator pack. The guide will hold a source-linked idea bank; ready-to-use drafts can go in a separate `Content_Pack.md` beside the PDF and guide.
+
 For curriculum and policy documents, follow the existing `education/` pattern: policy, framework, curriculum, then board, class, and subject. Add a new year under the appropriate section when documents change.
 
 Only publish files you have the right to share. The repository does not grant a license for third-party content.
