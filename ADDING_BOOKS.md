@@ -18,6 +18,8 @@ Keep the PDF and any matching Markdown guide in the same book folder. A guide is
 
 To create a guide from a new PDF, use the [`book-to-study-guide` skill](skills/book-to-study-guide/SKILL.md). It reads the source, builds a chapter or theme map, writes a source-grounded Markdown companion, and checks its PDF references before publication.
 
+The skill's [PDF-to-Markdown framework](skills/book-to-study-guide/references/markdown-framework.md) lists what to include in the guide and how to verify it.
+
 For curriculum and policy documents, follow the existing `education/` pattern: policy, framework, curriculum, then board, class, and subject. Add a new year under the appropriate section when documents change.
 
 Only publish files you have the right to share. The repository does not grant a license for third-party content.

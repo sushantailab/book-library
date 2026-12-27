@@ -5,7 +5,7 @@ description: Turn a user-provided book PDF into a source-grounded Markdown study
 
 # Book to study guide
 
-Create a useful reading companion from the supplied PDF, not a raw text dump. Choose the guide's shape from the book and the user's purpose. The [observed guide patterns](references/guide-patterns.md) summarize the six existing product-management companions; read them when deciding between a chapter guide and a thematic playbook.
+Create a useful reading companion from the supplied PDF, not a raw text dump. Follow the [Book PDF to Markdown framework](references/markdown-framework.md) for the content and verification standard. Choose the guide's shape from the book and the user's purpose. The [observed guide patterns](references/guide-patterns.md) summarize the six existing product-management companions; read them when deciding between a chapter guide and a thematic playbook.
 
 ## Read the source
 
@@ -15,18 +15,13 @@ Create a useful reading companion from the supplied PDF, not a raw text dump. Ch
 
 ## Write the Markdown
 
-- Put the guide beside the PDF in the book's folder. Start with title, author/source edition, purpose, page-reference convention, a short source-versus-interpretation note, and a linked contents list.
-- Default to the source's chapter or section order. For each substantial section, explain the main argument, important evidence or story, named methods or frameworks, caveats, and what a reader can do with it. Give a source page or page range for substantive claims and examples.
-- When the user asks for an operating playbook, organize by practical task instead. Include a chapter-to-playbook source map so readers can trace each theme back to the book.
-- Explain a framework in terms useful for application: purpose, when it fits, inputs, steps or relationships, output, limits, and source location. Include only fields the source supports.
-- Capture a real story or case with its setting, action, result if known, and lesson. Distinguish an example in the book from an illustration newly created for the guide. Never supply a plausible outcome as though the book reported it.
-- Label original synthesis, exercises, templates, current-day applications, and AI prompts as **Derived application** or **Illustrative example**. Date historical company/product claims to the source edition.
-- Use indexes of frameworks, cases, terms, and practical tools when the book has enough material to make them useful. Convert important diagrams into clear prose or valid Markdown tables; note what a visual cannot be captured in text.
-- Adapt to the genre. A novel or memoir may need characters, chronology, plot or story beats, themes, and spoiler labels. Do not force a business-framework template onto it. A short process guide may use its modes as sections rather than pretend it has book chapters.
+- Use the linked framework for required sections, optional components, guide shapes, and the Markdown skeleton. Put the guide beside the PDF.
+- Default to source order. Use a thematic playbook when requested, with a chapter-to-theme source map. Adapt the fields to the genre and actual content; do not fill unsupported categories.
+- Page-link substantive claims and examples. Clearly label derived applications and new illustrations. Never present an invented case, outcome, or modern claim as something reported by the book.
 
 ## Verify
 
-Check the guide against the coverage map so no substantive chapter disappears. Spot-check page references, names, numbers, claims, and cases in the PDF. Confirm derived material is visibly separated from source claims, all local links work, tables render as Markdown, and there are no unfinished placeholders or invented citations. State any unreadable pages or limits in the guide rather than silently filling them in.
+Apply the framework's final checks. State any unreadable pages or limits in the guide rather than silently filling them in.
 
 ## Book library publication, when requested
 
