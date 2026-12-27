@@ -1,0 +1,21 @@
+# Adding books
+
+Use one top-level folder per subject or collection. The existing `product-management/` folder is an example; add folders such as `history/`, `fiction/`, or `science/` as the collection grows.
+
+Within a subject, use a numbered folder per book to make the intended order clear:
+
+```text
+subject/
+├── README.md
+├── 01-first-book/
+│   ├── First Book.pdf
+│   └── First Book Notes.md
+└── 02-second-book/
+    └── Second Book.pdf
+```
+
+Keep the PDF and any matching Markdown guide in the same book folder. A guide is optional. Preserve meaningful source filenames and avoid duplicates of the same edition. List each book in the subject `README.md` in reading order, with links to its PDF and guide. Add the subject to the root `README.md`.
+
+For curriculum and policy documents, follow the existing `education/` pattern: policy, framework, curriculum, then board, class, and subject. Add a new year under the appropriate section when documents change.
+
+Only publish files you have the right to share. The repository does not grant a license for third-party content.
