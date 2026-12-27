@@ -13,7 +13,7 @@ PM_BOOKS = [
     ("02-the-mom-test", "The Mom Test", "The-Mom-Test.pdf", "The_Mom_Test_Customer_Discovery_Playbook.md"),
     ("03-the-lean-product-playbook", "The Lean Product Playbook", "The_Lean_Product_Playbook_by_Dan_Olsen.pdf", "The_Lean_Product_Playbook_Product_Management_Study_Guide.md"),
     ("04-design-for-how-people-learn", "Design for How People Learn", "Design For How People Learn (Voices That Matter).pdf", "Design_for_How_People_Learn_Product_Management_Study_Guide.md"),
-    ("05-never-lose-a-customer-again", "Never Lose a Customer Again", "never-lose-a-customer-again-turn-any-sale-into-lifelong-loyalty-in-100-days.pdf", None),
+    ("05-never-lose-a-customer-again", "Never Lose a Customer Again", None, None),
     ("06-life-at-the-speed-of-play", "Life at the Speed of Play", "Life_at_the_Speed_of_Play_-_Mark_Pincus.pdf", "Life_at_the_Speed_of_Play_Product_Management_Study_Guide.md"),
     ("07-cracking-the-pm-interview", "Cracking the PM Interview", "Cracking the PM Interview.pdf", "Cracking_the_PM_Interview_Product_Management_Study_Guide.md"),
 ]
@@ -68,13 +68,14 @@ def main():
         copy(source, target)
         boards.append((board, int(grade), subject, target))
 
-    pm_lines = ["# Product management books", "", "Suggested reading order. Each folder holds the original PDF and its related Markdown study guide, when available.", "", "| Order | Book | PDF | Study guide |", "| --- | --- | --- | --- |"]
+    pm_lines = ["# Product management books", "", "Suggested reading order. Each available book folder holds the original PDF and its related Markdown study guide, when available. The PDF for entry 05 must be supplied again because the file in the source collection was an HTML server error.", "", "| Order | Book | PDF | Study guide |", "| --- | --- | --- | --- |"]
     for slug, title, pdf, guide in PM_BOOKS:
         folder = out / "product-management" / slug
-        copy(args.pm / pdf, folder / pdf)
+        if pdf:
+            copy(args.pm / pdf, folder / pdf)
         if guide:
             copy(args.pm / guide, folder / guide)
-        pdf_link = link("PDF", Path(slug) / pdf)
+        pdf_link = link("PDF", Path(slug) / pdf) if pdf else "Awaiting valid PDF"
         guide_link = link("Markdown", Path(slug) / guide) if guide else "—"
         pm_lines.append(f"| {slug[:2]} | {title} | {pdf_link} | {guide_link} |")
     (out / "product-management/README.md").write_text("\n".join(pm_lines) + "\n", encoding="utf-8")
@@ -100,7 +101,8 @@ def main():
         "# Book library", "", "A browsable collection of the supplied PDFs, Markdown guides, and curriculum images.", "",
         "## Browse", "", "1. " + link("Education references", Path("education/README.md")) + " — policy → frameworks → curriculum → board documents.",
         "2. " + link("Product management books", Path("product-management/README.md")) + " — numbered suggested reading order, with guides beside their PDFs.",
-        "", "The original files are copied without changing their contents. Numbered folders express browsing order; they do not alter the documents themselves.",
+        "", "## Add more books", "", "Create a subject folder such as `history/` or `fiction/`. Within it, use numbered book folders to show reading order, and place each PDF beside its related Markdown notes. Add a subject `README.md` listing the books and linking to both files. See " + link("Adding books", Path("ADDING_BOOKS.md")) + " for the folder pattern.",
+        "", "The included source files are copied without changing their contents. Numbered folders express browsing order; they do not alter the documents themselves.",
         "", "No license is granted for third-party books or documents by this repository.",
     ]
     (out / "README.md").write_text("\n".join(root_lines) + "\n", encoding="utf-8")
