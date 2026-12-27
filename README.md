@@ -6,6 +6,7 @@ A browsable collection of the supplied PDFs, Markdown guides, and curriculum ima
 
 1. [Education references](education/README.md) — policy → frameworks → curriculum → board documents.
 2. [Product management books](product-management/README.md) — numbered suggested reading order, with guides beside their PDFs.
+3. [16-book product management reading list](product-management/reading-list/README.md) — image-order collection with eight available PDFs and independent Markdown guides.
 
 ## Add more books
 

@@ -2,6 +2,8 @@
 
 Suggested reading order. Each available book folder holds the original PDF and its related Markdown study guide, when available. The PDF for entry 05 must be supplied again because the file in the source collection was an HTML server error.
 
+The [16-book product management reading list](reading-list/README.md) follows the supplied image order and pairs eight available PDFs with independent, page-free Markdown guides.
+
 | Order | Book | PDF | Study guide |
 | --- | --- | --- | --- |
 | 01 | An Introduction to Design Thinking | [PDF](01-design-thinking/design_thinking.pdf) | [Markdown](01-design-thinking/An_Introduction_to_Design_Thinking_Product_Management_Study_Guide.md) |
